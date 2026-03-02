@@ -4,9 +4,9 @@
 
 
 
-- 🌱 I’m currently learning **MEARN**
+- 🌱 I’m currently learning **Machine Learning**
 
-- 💬 Ask me about **React-Native**
+- 💬 Ask me about **React-Native and MERN**
 
 - 📫 How to reach me **amishjha3593@gmail.com**
 
