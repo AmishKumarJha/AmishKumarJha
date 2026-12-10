@@ -1,11 +1,9 @@
+### Hi there 👋
 
-<h1 align="center">Hi 👋, I'm Amish Kumar Jha</h1>
-<h3 align="center">A passionate developer from India</h3>
+I'm Amish Kumar Jha!
 
-
-
-- 🌱 I’m currently learning **Machine Learning**
-
+- 💻 I’m a developer from India building web and mobile apps.
+- 🌱 I’m currently learning **machine learning**.
 - 💬 Ask me about **Laravel, MERN, and mobile apps with Expo**.
 
 <h3 align="left">Connect with me:</h3>
