@@ -2,9 +2,9 @@
 
 I'm Amish Kumar Jha!
 
-- 💻 I’m a developer from India building web and mobile apps.
-- 🌱 I’m currently learning **machine learning**.
-- 💬 Ask me about **Laravel, MERN, and mobile apps with Expo**.
+- 🎓 Computer Science Student from **Sister Nivedita University**.
+- 🌱 Currently learning **AI & ML, Flutter, and Docker**.
+- 🛠️ Proficient in **Laravel and MERN**.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
