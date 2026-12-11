@@ -3,6 +3,7 @@
 I'm Amish Kumar Jha!
 
 - 🎓 Computer Science Student from **Sister Nivedita University**.
+- 💼 Full Stack Developer Intern at [HSR Hi-Tech Solutions](https://www.hsrsolutions.co.in/).
 - 🌱 Currently learning **AI & ML, Flutter, and Docker**.
 - 🛠️ Proficient in **Laravel and MERN**.
 
