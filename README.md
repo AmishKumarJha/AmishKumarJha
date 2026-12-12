@@ -25,6 +25,7 @@ I'm Amish Kumar Jha!
 [![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![React](https://img.shields.io/badge/React-111111?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![React Native](https://img.shields.io/badge/React%20Native-111111?style=flat&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
+[![Flutter](https://img.shields.io/badge/Flutter-111111?style=flat&logo=flutter&logoColor=54C5F8)](https://flutter.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat&logo=mongodb&logoColor=47A248)](https://www.mongodb.com/)
 [![Express.js](https://img.shields.io/badge/Express.js-111111?style=flat&logo=express&logoColor=FFFFFF)](https://expressjs.com)
